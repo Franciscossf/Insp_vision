@@ -1,0 +1,47 @@
+{
+  "menus": [
+    {
+      "title": "Arquivo",
+      "items": [
+        {
+          "label": "Carregar Imagem",
+          "action": "load_image",
+          "shortcut": null,
+          "type": "action"
+        },
+        {
+          "type": "separator"
+        },
+        {
+          "label": "Sair",
+          "action": "close",
+          "shortcut": null,
+          "type": "action"
+        }
+      ]
+    },
+    {
+      "title": "Exibir",
+      "items": [
+        {
+          "label": "Bloquear proporção",
+          "action": "toggle_aspect_lock",
+          "checkable": true,
+          "checked": true,
+          "type": "action"
+        }
+      ]
+    },
+    {
+      "title": "Ajuda",
+      "items": [
+        {
+          "label": "Sobre",
+          "action": "show_about",
+          "shortcut": null,
+          "type": "action"
+        }
+      ]
+    }
+  ]
+}
